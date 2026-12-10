@@ -78,13 +78,17 @@ O ContabilFlow está sendo estruturado para apoiar diferentes rotinas de um escr
 
 ## 📈 Minha atividade no GitHub
 
+
+## 📈 Minha atividade no GitHub
+
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=wendersonqsantos&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+<img src="https://github-readme-stats.vercel.app/api?username=wendersonqsantos&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="Estatísticas do GitHub" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wendersonqsantos&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wendersonqsantos&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Linguagens mais utilizadas" />
 
 </div>
+
 
 ## 🐍 Contribuições
 
