@@ -1,8 +1,6 @@
 &#x20;\<div align="center">
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Wenderson+Santos!;Desenvolvimento+de+Software;Estudando+e+construindo+com+.NET;Transformando+ideias+em+solu%C3%A7%C3%B5es](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&duration=3000\&pause=900\&color=58A6FF\&center=true\&vCenter=true\&width=700\&lines=Ol%C3%A1%2C+eu+sou+Wenderson+Santos!;Desenvolvimento+de+Software;Estudando+e+construindo+com+.NET;Transformando+ideias+em+solu%C3%A7%C3%B5es)" alt="Apresentação animada" />
-\</a>
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Wenderson+Santos!;Desenvolvimento+de+Software;Estudando+e+construindo+com+.NET;Transformando+ideias+em+solu%C3%A7%C3%B5es](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&duration=3000\&pause=900\&color=58A6FF\&center=true\&vCenter=true\&width=700\&lines=Ol%C3%A1%2C+eu+sou+Wenderson+Santos!;Desenvolvimento+de+Software;Estudando+e+construindo+com+.NET;Transformando+ideias+em+solu%C3%A7%C3%B5es)" alt="Apresentação animada" /> \</a>
 
 # Wenderson Santos
 
