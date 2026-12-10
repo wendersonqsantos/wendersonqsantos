@@ -1,10 +1,11 @@
-<div align="center">
+ <div align="center">
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Wenderson+Santos!;Desenvolvimento+de+Software;Estudando+e+construindo+com+.NET;Transformando+ideias+em+solu%C3%A7%C3%B5es" alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Wenderson+Santos!;Desenvolvimento+de+Software;Estudando+e+construindo+com+.NET;Transformando+ideias+em+solu%C3%A7%C3%B5es" alt="Apresentação animada" />
 </a>
 
 # Wenderson Santos
+
 ### Desenvolvedor de Software | Foco em Full Stack
 
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
@@ -13,7 +14,9 @@
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-wendersonqsantos-181717?style=flat&logo=github)](https://github.com/wendersonqsantos)
+<a href="https://github.com/wendersonqsantos">
+  <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github" alt="GitHub Perfil" />
+</a>
 
 </div>
 
@@ -34,7 +37,8 @@ Atualmente, meu principal projeto é o **ContabilFlow**, um sistema de gestão c
 
 <div align="center">
 
-### [📊 ContabilFlow](https://github.com/wendersonqsantos/ContabilFlow)
+### 📊 [ContabilFlow](https://github.com/wendersonqsantos/ContabilFlow)
+
 **Sistema de gestão contábil para escritórios de contabilidade**
 
 </div>
@@ -51,7 +55,7 @@ O ContabilFlow está sendo estruturado para apoiar diferentes rotinas de um escr
 
 **Tecnologias atualmente utilizadas:** C#, .NET 10 e ASP.NET Core Web API.
 
-**Tecnologias/recursos planejados:** Entity Framework Core, banco de dados relacional, autenticação e autorização. A escolha do banco de dados ainda será confirmada.
+**Tecnologias e recursos planejados:** Entity Framework Core, banco de dados relacional, autenticação e autorização. A escolha do banco de dados ainda será confirmada.
 
 > O projeto está em desenvolvimento. As funcionalidades e tecnologias planejadas serão adicionadas ao repositório conforme forem implementadas e validadas.
 
@@ -66,39 +70,36 @@ O ContabilFlow está sendo estruturado para apoiar diferentes rotinas de um escr
 | Modelagem | BPMN, UML e DDD |
 | Próximos estudos | HTML, CSS, JavaScript e desenvolvimento frontend |
 
-<p align="center">
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,git,github,html,css,js" alt="Tecnologias e ferramentas" />
-</p>
+
+</div>
 
 ## 📈 Minha atividade no GitHub
 
 <div align="center">
 
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=wendersonqsantos&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=wendersonqsantos&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wendersonqsantos&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
-</div>
-
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wendersonqsantos&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
 
 </div>
 
 ## 🐍 Contribuições
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/wendersonqsantos/wendersonqsantos/output/github-contribution-grid-snake-dark.svg" alt="Animação das contribuições do GitHub" />
+
+<img src="https://raw.githubusercontent.com/wendersonqsantos/wendersonqsantos/output/github-contribution-grid-snake-dark.svg" alt="Animação das contribuições do GitHub" width="100%" />
+
 </div>
 
 ## 📫 Vamos nos conectar?
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github)](https://github.com/wendersonqsantos)
+<a href="https://github.com/wendersonqsantos">
+  <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github" alt="GitHub Perfil" />
+</a>
 
-</div>
-
----
-
-<div align="center">
-<sub>Construindo, aprendendo e evoluindo um commit de cada vez. 💙</sub>
-</div>
+</div
