@@ -68,6 +68,37 @@ O ContabilFlow está sendo estruturado para apoiar diferentes rotinas de um escr
 **Tecnologias e recursos planejados:** Entity Framework Core, banco de dados relacional, autenticação e autorização. A escolha do banco de dados ainda será confirmada.
 
 > O projeto está em desenvolvimento. As funcionalidades e tecnologias planejadas serão adicionadas ao repositório conforme forem implementadas e validadas.
+## 🗺️ Roadmap de Desenvolvimento — ContabilFlow
+
+A evolução do ContabilFlow está organizada em etapas, desde a modelagem do negócio até a implementação dos módulos do sistema.
+
+### ✅ Concluído
+- [x] Criação da estrutura inicial da API com ASP.NET Core .NET 10.
+- [x] Configuração inicial do Swagger e OpenAPI.
+- [x] Implementação da entidade `EscritorioContabil`.
+- [x] Implementação da entidade `Usuario`.
+- [x] Regras de negócio e validações iniciais das entidades.
+- [x] Testes manuais dos principais comportamentos implementados.
+
+### 🚧 Em andamento
+- [ ] Revisão e ampliação dos testes da entidade `Usuario`.
+- [ ] Validação das regras de cadastro e atualização de usuários.
+- [ ] Consolidação do modelo de domínio do módulo Administração.
+
+### 📌 Planejado
+- [ ] Implementação de perfis de acesso.
+- [ ] Implementação de permissões e controle de acesso.
+- [ ] Relacionamento entre usuários, perfis e permissões.
+- [ ] Gestão de clientes e empresas.
+- [ ] Gestão documental.
+- [ ] Módulo contábil.
+- [ ] Módulo fiscal.
+- [ ] Departamento pessoal.
+- [ ] Tarefas e obrigações.
+- [ ] Financeiro e contratos.
+- [ ] Relatórios e indicadores.
+
+**Objetivo:** desenvolver uma plataforma integrada para apoiar a gestão e a operação de escritórios de contabilidade.
 
 ## 🧰 Tecnologias e ferramentas
 
