@@ -33,13 +33,22 @@ Atualmente, meu principal projeto é o **ContabilFlow**, um sistema de gestão c
 - 🎯 **Objetivo:** evoluir na construção de aplicações completas, do backend à interface.
 - 💬 **Interesses:** desenvolvimento web, integração de sistemas, modelagem de processos e tecnologia aplicada a negócios.
 
+
 ## 🚀 Projeto em destaque
 
 <div align="center">
 
-### 📊 [ContabilFlow](https://github.com/wendersonqsantos/ContabilFlow)
+<a href="https://github.com/wendersonqsantos/ContabilFlow">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=wendersonqsantos&repo=ContabilFlow&theme=tokyonight&hide_border=true" alt="ContabilFlow" />
+</a>
+
+### 📊 ContabilFlow
 
 **Sistema de gestão contábil para escritórios de contabilidade**
+
+<a href="https://github.com/wendersonqsantos/ContabilFlow">
+  <img src="https://img.shields.io/badge/VER%20PROJETO-181717?style=for-the-badge&logo=github" alt="Ver projeto" />
+</a>
 
 </div>
 
