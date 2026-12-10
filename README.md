@@ -39,34 +39,20 @@ Atualmente, meu principal projeto é o **ContabilFlow**, um sistema de gestão c
 <div align="center">
 
 <a href="https://github.com/wendersonqsantos/ContabilFlow">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=wendersonqsantos&repo=ContabilFlow&theme=tokyonight&hide_border=true" alt="ContabilFlow" />
+  <img src="https://img.shields.io/badge/ContabilFlow-Sistema%20de%20Gest%C3%A3o%20Cont%C3%A1bil-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="ContabilFlow" />
 </a>
 
 ### 📊 ContabilFlow
 
 **Sistema de gestão contábil para escritórios de contabilidade**
 
+Desenvolvido com C#, .NET 10 e ASP.NET Core Web API.
+
 <a href="https://github.com/wendersonqsantos/ContabilFlow">
-  <img src="https://img.shields.io/badge/VER%20PROJETO-181717?style=for-the-badge&logo=github" alt="Ver projeto" />
+  <img src="https://img.shields.io/badge/ACESSAR%20REPOSIT%C3%93RIO-181717?style=for-the-badge&logo=github" alt="Acessar repositório" />
 </a>
 
 </div>
-
-O ContabilFlow está sendo estruturado para apoiar diferentes rotinas de um escritório contábil:
-
-- Administração de escritórios e usuários;
-- Gestão de clientes e empresas;
-- Controle de documentos;
-- Processos contábeis e fiscais;
-- Departamento pessoal;
-- Tarefas e obrigações;
-- Financeiro e contratos.
-
-**Tecnologias atualmente utilizadas:** C#, .NET 10 e ASP.NET Core Web API.
-
-**Tecnologias e recursos planejados:** Entity Framework Core, banco de dados relacional, autenticação e autorização. A escolha do banco de dados ainda será confirmada.
-
-> O projeto está em desenvolvimento. As funcionalidades e tecnologias planejadas serão adicionadas ao repositório conforme forem implementadas e validadas.
 
 ## 🧰 Tecnologias e ferramentas
 
