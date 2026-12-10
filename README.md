@@ -74,10 +74,12 @@ O ContabilFlow está sendo estruturado para apoiar diferentes rotinas de um escr
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=wendersonqsantos&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wendersonqsantos&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=wendersonqsantos&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=wendersonqsantos&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wendersonqsantos&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
+</div>
+
 
 </div>
 
