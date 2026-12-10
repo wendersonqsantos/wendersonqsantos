@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Wenderson+Santos!;Desenvolvimento+de+Software;Estudando+e+construindo+com+.NET;Transformando+ideias+em+solu%C3%A7%C3%B5es" alt="Apresentação animada" />
@@ -33,7 +33,6 @@ Atualmente, meu principal projeto é o **ContabilFlow**, um sistema de gestão c
 - 🎯 **Objetivo:** evoluir na construção de aplicações completas, do backend à interface.
 - 💬 **Interesses:** desenvolvimento web, integração de sistemas, modelagem de processos e tecnologia aplicada a negócios.
 
-
 ## 🚀 Projeto em destaque
 
 <div align="center">
@@ -53,6 +52,22 @@ Desenvolvido com C#, .NET 10 e ASP.NET Core Web API.
 </a>
 
 </div>
+
+O ContabilFlow está sendo estruturado para apoiar diferentes rotinas de um escritório contábil:
+
+- Administração de escritórios e usuários;
+- Gestão de clientes e empresas;
+- Controle de documentos;
+- Processos contábeis e fiscais;
+- Departamento pessoal;
+- Tarefas e obrigações;
+- Financeiro e contratos.
+
+**Tecnologias atualmente utilizadas:** C#, .NET 10 e ASP.NET Core Web API.
+
+**Tecnologias e recursos planejados:** Entity Framework Core, banco de dados relacional, autenticação e autorização. A escolha do banco de dados ainda será confirmada.
+
+> O projeto está em desenvolvimento. As funcionalidades e tecnologias planejadas serão adicionadas ao repositório conforme forem implementadas e validadas.
 
 ## 🧰 Tecnologias e ferramentas
 
@@ -81,8 +96,6 @@ Desenvolvido com C#, .NET 10 e ASP.NET Core Web API.
 
 </div>
 
-
-
 ## 🐍 Contribuições
 
 <div align="center">
@@ -99,4 +112,12 @@ Desenvolvido com C#, .NET 10 e ASP.NET Core Web API.
   <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github" alt="GitHub Perfil" />
 </a>
 
-</div
+</div>
+
+---
+
+<div align="center">
+
+<sub>Construindo, aprendendo e evoluindo um commit de cada vez. 💙</sub>
+
+</div>
