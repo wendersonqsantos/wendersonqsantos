@@ -1,7 +1,7 @@
  <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Wenderson+Santos!;Desenvolvimento+de+Software;Estudando+e+construindo+com+.NET" alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Wenderson+Santos!;Desenvolvimento+de+Software;Construindo+com+C%23+e+.NET" alt="Apresentação animada" />
 </a>
 
 # Wenderson Santos
@@ -11,6 +11,7 @@
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
 <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 
 </div>
@@ -19,60 +20,53 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou profissional de Tecnologia da Informação e estou desenvolvendo minha trajetória em desenvolvimento de software.
+Sou formado em **Sistemas de Informação** e direciono minha trajetória profissional para o desenvolvimento de software.
 
-Tenho interesse em desenvolvimento web, arquitetura de sistemas e soluções tecnológicas para negócios.
+Minha experiência anterior na área contábil também contribui para compreender processos de negócio e transformar necessidades operacionais em soluções tecnológicas.
 
-Atualmente, meu foco é o desenvolvimento do **ContabilFlow**, utilizando C#, .NET 10 e ASP.NET Core.
+Tenho interesse em desenvolvimento web, APIs, arquitetura de software e construção de sistemas com foco em organização, qualidade e evolução contínua.
+
+Atualmente, meu foco de desenvolvimento é **C#, .NET e ASP.NET Core**.
 
 ## 🚀 Projeto em destaque
 
 <div align="center">
 
-<a href="https://github.com/wendersonqsantos/ContabilFlow">
-  <img src="https://img.shields.io/badge/ContabilFlow-Sistema%20de%20Gest%C3%A3o%20Cont%C3%A1bil-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="ContabilFlow" />
+<a href="https://github.com/wendersonqsantos/Quantum">
+  <img src="https://img.shields.io/badge/Quantum-Sistema%20de%20Gest%C3%A3o%20Cont%C3%A1bil-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Quantum" />
 </a>
 
-### ContabilFlow
+### Quantum
 
-Sistema de gestão contábil para escritórios de contabilidade.
+Plataforma de gestão contábil para escritórios de contabilidade, desenvolvida com **C#, .NET 10 e ASP.NET Core Web API**.
 
-Desenvolvido com **C#, .NET 10 e ASP.NET Core Web API**.
+O projeto está em desenvolvimento incremental, com foco atual nas regras de negócio, domínio, administração e controle de acesso.
 
-<a href="https://github.com/wendersonqsantos/ContabilFlow">
+<a href="https://github.com/wendersonqsantos/Quantum">
   <img src="https://img.shields.io/badge/ACESSAR%20PROJETO-181717?style=for-the-badge&logo=github" alt="Acessar projeto" />
 </a>
 
 </div>
 
-## 🏗️ Arquitetura do projeto
+## 🧩 Desenvolvimento atual
 
-```mermaid
-flowchart TD
-    A[Usuários] --> B[ContabilFlow API]
-    B --> C[Administração]
-    B --> D[Clientes e Empresas]
-    B --> E[Gestão Contábil e Fiscal]
-    B --> F[Documentos e Tarefas]
-    B --> G[Financeiro e Contratos]
-    B --> H[Relatórios]
-```
+- **Domínio:** entidades e regras para escritórios contábeis, usuários e clientes.
+- **Validações:** CPF, CNPJ e dados cadastrais.
+- **Acesso:** estrutura de perfis e associação entre usuários e perfis.
+- **Persistência:** configuração inicial com Entity Framework Core e provedor SQL Server.
+- **Qualidade:** suíte automatizada com xUnit; 35 testes aprovados na última execução registrada.
 
-*Visão conceitual dos módulos planejados para o sistema.*
-
-## 🗺️ Evolução do projeto
-
-- ✅ **Concluído:** estrutura inicial da API e entidades Escritório e Usuário.
-- 🚧 **Em andamento:** validações e consolidação do módulo Administração.
-- 📌 **Próximos passos:** perfis de acesso, permissões e módulos de negócio.
+A API já possui configuração inicial de ASP.NET Core, Swagger e OpenAPI. A implementação dos endpoints e a persistência completa ainda fazem parte das próximas etapas.
 
 ## 🧰 Tecnologias
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,git,github,html,css,js" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,git,github,js,html,css,mysql" alt="Tecnologias" />
 
 </div>
+
+**Também estudando:** React, TypeScript e desenvolvimento de APIs REST.
 
 ## 📈 GitHub
 
