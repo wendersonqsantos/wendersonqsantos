@@ -52,6 +52,7 @@ Graduado em **Sistemas de Informação (FUMEC)**, com 12 anos de experiência em
 <div align="center">
 
 [![Site](https://img.shields.io/badge/Site-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wendersonqsantos.keepo.bio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([SEU-LINK](https://www.linkedin.com/in/wenderson-quintino-dos-santos-0936822b6/)).
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/wendersonqss)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/wendersonqsantos/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@wendersonqsantos)
