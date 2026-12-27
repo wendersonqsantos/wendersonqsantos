@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:1f6feb&height=180&section=header&text=Wenderson%20Santos&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20C%23%20%7C%20.NET%20%7C%20ASP.NET%20Core&descSize=18&descAlignY=60" alt="Wenderson Santos" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Wenderson!;12+anos+de+contabilidade%2C+agora+em+software;Construindo+com+C%23+e+.NET)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Wenderson!;Mais+de+10+anos+de+contabilidade;Construindo+com+C%23+e+.NET)](https://git.io/typing-svg)
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -18,7 +18,7 @@
 
 ## 👋 Sobre
 
-Graduado em **Sistemas de Informação (FUMEC)**, com 12 anos de experiência em contabilidade. Uso esse conhecimento de processos de negócio para transformar rotinas operacionais em sistemas, com foco em **C#, .NET e ASP.NET Core**.
+Graduado em **Sistemas de Informação (FUMEC)**, com mais de 10 anos de vivência contábil e administrativa (2011 a 2025). Uso esse conhecimento de processos de negócio para transformar rotinas operacionais em sistemas, com foco em **C#, .NET e ASP.NET Core**. Busco uma vaga júnior ou trainee em desenvolvimento de software.
 
 ## 🚀 Projetos
 
@@ -26,15 +26,15 @@ Graduado em **Sistemas de Informação (FUMEC)**, com 12 anos de experiência em
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/wendersonqsantos/Quantum">Quantum</a></h3>
-      <p>Plataforma de gestão contábil para escritórios de contabilidade.</p>
-      <p><b>C#</b> · <b>.NET 10</b> · <b>ASP.NET Core</b> · <b>EF Core</b></p>
-      <p><sub>Em desenvolvimento</sub></p>
+      <p>Sistema de gestão para escritórios contábeis, com domínio modelado, documentação com Swagger, 35 testes automatizados com xUnit e CI no GitHub Actions. Persistência e endpoints ainda em construção.</p>
+      <p><b>C#</b> · <b>.NET 10</b> · <b>ASP.NET Core</b> · <b>xUnit</b></p>
+      <p><sub>Projeto pessoal em desenvolvimento</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/wendersonqsantos/Navaja">Navaja</a></h3>
-      <p>API de agendamento para barbearias, com cardápio de serviços e pagamento por Pix e cartão.</p>
+      <p>API de agendamento para barbearias, com persistência em PostgreSQL e CRUD de serviços funcionando. Testes ainda no começo; agendamento e pagamento Pix/cartão planejados.</p>
       <p><b>ASP.NET Core</b> · <b>EF Core</b> · <b>PostgreSQL</b></p>
-      <p><sub>Em desenvolvimento</sub></p>
+      <p><sub>Projeto pessoal em desenvolvimento</sub></p>
     </td>
   </tr>
 </table>
@@ -47,7 +47,7 @@ Graduado em **Sistemas de Informação (FUMEC)**, com 12 anos de experiência em
 
 </div>
 
-**Estudando agora:** React, TypeScript e desenvolvimento de APIs REST.
+**Estudando agora:** React e TypeScript.
 
 ## 📫 Contato
 
